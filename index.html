@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dragon Ball API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Estrutura principal do formulário (index.html) -->
+  <main class="cartao-formulario">
+    <h2>Busca de Personagem</h2>
+    <p class="instrucao">Digite o nome do personagem e clique em "Buscar" para preencher as informações</p>
+
+
+    <form id="formulario-personagem">
+      <!-- Linha de Busca de CEP -->
+      <label for="campo-nome">Nome</label>
+      <div class="linha-busca">
+        <input type="text" id="campo-nome" placeholder="Ex: Goku" required>
+        <button type="submit" id="botao-buscar">Buscar</button>
+      </div>
+      <span id="mensagem-status" class="mensagem"></span>
+
+      <!-- Campos Automáticos Preenchidos via API (Readonly) -->
+
+      <span id="mensagem-status" class="mensagem"></span>
+      <img id="imagem-personagem" class="imagem-personagem" alt="Imagem do personagem">
+      
+      <label for="campo-genero">Gênero</label>
+      <input type="text" id="campo-genero" placeholder="Aguardando Gênero..." readonly>
+
+      <label for="campo-ki">KI</label>
+      <input type="text" id="campo-ki" placeholder="Aguardando KI..." readonly>
+
+      <label for="campo-maxki">MAX.KI</label>
+      <input type="text" id="campo-maxki" placeholder="Aguardando MAX.KI..." readonly>
+
+      <div class="linha-dupla">
+        <div>
+          <label for="campo-race">Raça</label>
+          <input type="text" id="campo-race" placeholder="Raça" readonly>
+        </div>
+        <div>
+          <label for="campo-afiliacao">Afiliação</label>
+          <input type="text" id="campo-afiliacao" placeholder="Afiliação" readonly>
+        </div>
+      </div>
+  </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
